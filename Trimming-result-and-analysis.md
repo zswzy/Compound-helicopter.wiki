@@ -1,7 +1,7 @@
 # This page illustrates the trimming results and analysis
 ## Basic trimming
 
-Basic trimming means that we don't consider the propeller and any other redundant control variables. The trimmed variables are:
+In basic trimming, we don't consider the propeller and any other redundant control variables. The trimmed variables are:
 - $\theta_0$
 - $\theta_{diff}$
 - $\theta_{1c}$ : longitidunal cyclic pitch
