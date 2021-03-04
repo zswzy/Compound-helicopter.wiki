@@ -13,4 +13,4 @@ Basic trimming means that we don't consider the propeller and any other redundan
 
 Eight equations are used, among which 3 are force equilibrium, 3 are moment equilibrium, other 2 are for induced velocity calculation.
 
-![](https://tva1.sinaimg.cn/large/e6c9d24ely1go7u4ifut1j21g20t0mys.jpg)
+![U-control](https://tva1.sinaimg.cn/large/e6c9d24ely1go7u4ifut1j21g20t0mys.jpg)
