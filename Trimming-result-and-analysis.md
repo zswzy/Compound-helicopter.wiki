@@ -35,7 +35,7 @@ Compared to the results in[], the above results show good consistency.
 The results show good consistency with real-life situations. The helicopter tends to be 'nose down' as it accelerates. The roll angle shows a little variation (within 1 degree) because CCH has no tail rotor so little side force. 
 
 **Trimmed required power:**
-![U-power](https://tva1.sinaimg.cn/large/008eGmZEly1go7v07jvhsj313v0u0t9z.jpg =300*200)
+![U-power](https://tva1.sinaimg.cn/large/008eGmZEly1go7v07jvhsj313v0u0t9z.jpg)
 
 Maybe the most important thing about the global performance of trimmed states is the required power. This figure illustrates a good tendency of the power required for different flight speeds. The helicopter needs more power to hover than forwarding flight(>0 - 60m/s) because when in hover states, the rotor needs more power to accelerate the flow, while in forwarding flight, more inflow is produced by the wind so the rotor needs to accelerate less flow. In other words, the induced velocity decreases as the speed increase. 
 
