@@ -18,6 +18,7 @@ Without the propeller, the CCH is nothing but a classical helicopter. So we can 
 
 **Trimmed control variables:**
 ![U-control](https://tva1.sinaimg.cn/large/e6c9d24ely1go7u4ifut1j21g20t0mys.jpg)
+<img src="https://www.google.com/doodles/kamma-rahbeks-241st-birthday" style="zoom:50%" />
 
 The red dash line is for a speed of 100m/s, which is the maximum speed for classical helicopters. Note that there is a slight decrease of the collective pitch as the speed increases from 0 to 50m/s, due to the forward flight velocity increase the relative speed of the advanced blade.  After 50 m/s, the rotor needs more thrust to provide the X direction forces for forwarding flight. Still, at the maximum speed of 130 m/s, the collective pitch is about 27 degrees. Technically speaking, linear aerodynamic modeling is not valid. Here 100 m/s limitation is like a model separation point, before which the model provides a high fidelity. We can find out that in the latter section after we add the propeller, the solution can be limited to a well-considered range where the linearization method works.
 
