@@ -12,7 +12,7 @@ Basic trimming means that we don't consider the propeller and any other redundan
 - $v_{i2}$
 
 Eight equations are used, among which 3 are force equilibrium, 3 are moment equilibrium, other 2 are for induced velocity calculation.
-
+The Algorithm used to solve the problem is the Levenberg-Marquardt algorithm. (A variation of gradient descent)
 
 Without the propeller, the CCH is nothing but a classical helicopter. So we can predict that the flight envelope cannot be too large. Although CCH can reach the speed of 150 m/s, considering the mathematical model is the modification based on the conventional helicopter, I finally limit the maximum trimming speed to 130 m/s. Actually, if one continues to trim beyond 130 m/s, the solution is going to be unrealistic, for instance, a cyclic pitch of 90 degrees, implicating that the linear aerodynamic model is not valid, so the solution is also meaningless. 
 
