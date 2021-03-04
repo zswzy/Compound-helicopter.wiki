@@ -25,7 +25,7 @@ Lateral cyclic pitch is in a small range of variation, however, longitudinal cyc
 
 The value of differential cyclic pitch mainly due to the different induced velocities of the upper rotor and lower rotor. At high speed, differential pitch converges to 0 so the corresponding induced velocity tends to be the same. This can be verified by the figure of induced velocity:
 
-![U-v0](https://tva1.sinaimg.cn/large/008eGmZEly1go7uymj0clj30v40nc3z7.jpg)
+![U-v0](https://tva1.sinaimg.cn/large/008eGmZEly1go7vagtnydj30v40nc3z7.jpg)
 
 Compared to the results in[], the above results show good consistency. 
 
