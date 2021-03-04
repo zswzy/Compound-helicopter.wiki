@@ -1,4 +1,4 @@
-This page illustrates the trimming results and analysis
+This page illustrates the trimming results and analysis.
 # Basic trimming
 
 In basic trimming, we don't consider the propeller and any other redundant control variables. The trimmed variables are:
