@@ -12,4 +12,5 @@ Basic trimming means that we don't consider the propeller and any other redundan
 - $\phi$
 - $v_{i1}$
 - $v_{i2}$
+
 Eight equations are used, among which 3 are force equilibrium, 3 are moment equilibrium, other 2 are for induced velocity calculation.
